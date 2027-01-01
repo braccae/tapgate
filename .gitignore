@@ -1,0 +1,33 @@
+# Secrets & Firebase
+google-services.json
+*firebase-adminsdk*.json
+*.jks
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+local.properties
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+captures/
+.cxx/
+*.apk
+*.aab
+
+# Go
+/bin/
+*.exe
+*.test
+*.out
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
